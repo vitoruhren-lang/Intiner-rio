@@ -106,7 +106,7 @@ header p {
 
 /* Container Principal */
 main {
-    max-width: 1200px;
+    max-width: 800px; /* Largura focada para melhor leitura */
     margin: 0 auto;
     padding: 0 1.5rem 4rem 1.5rem;
     width: 100%;
@@ -121,11 +121,13 @@ main {
     display: block;
 }
 
-/* DUAS COLUNAS GARANTIDAS (no computador) */
+/* Grid Centralizada */
 .timeline-grid, .grid {
-    display: grid !important;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    gap: 2rem !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem !important;
+    width: 100%;
 }
 
 .card {
@@ -137,8 +139,10 @@ main {
     transition: all 0.3s ease;
     display: flex;
     flex-direction: column;
+    align-items: center; /* Centraliza o conteúdo dentro do card */
     position: relative;
     width: 100%;
+    max-width: 650px; /* Largura ideal para os cards */
 }
 
 .card:hover {
@@ -161,17 +165,25 @@ main {
     z-index: 2;
 }
 
+/* CONTAINER E IMAGEM CENTRALIZADOS */
 .card-img-wrapper {
-    height: 220px;
+    height: 280px;
     width: 100%;
     overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.2);
 }
 
 .card-img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: center; /* Centraliza a imagem no meio do container */
     transition: transform 0.5s ease;
+    display: block;
+    margin: 0 auto;
 }
 
 .card:hover .card-img {
@@ -179,23 +191,24 @@ main {
 }
 
 .card-body {
-    padding: 1.5rem;
+    padding: 1.8rem;
     display: flex;
     flex-direction: column;
-    flex-grow: 1;
+    width: 100%;
+    text-align: left;
 }
 
 .card-title {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 1.25rem;
+    font-size: 1.35rem;
     font-weight: 700;
     margin-bottom: 0.8rem;
 }
 
 .card-text {
     color: var(--text-secondary);
-    font-size: 0.95rem;
-    line-height: 1.6;
+    font-size: 1rem;
+    line-height: 1.65;
 }
 
 /* Layout do Artigo (2ª Etapa) */
@@ -240,12 +253,12 @@ footer {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* Responsividade: Transiciona para 1 coluna apenas no celular */
+/* Responsividade */
 @media (max-width: 768px) {
-    .timeline-grid, .grid {
-        grid-template-columns: 1fr !important;
-    }
     .categories-nav {
         flex-direction: column;
+    }
+    .card-img-wrapper {
+        height: 200px;
     }
 }
