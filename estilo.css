@@ -121,11 +121,11 @@ main {
     display: block;
 }
 
-/* GRID EM DUAS COLUNAS */
-.timeline-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr); /* Força exatamente 2 colunas */
-    gap: 2rem;
+/* DUAS COLUNAS GARANTIDAS (no computador) */
+.timeline-grid, .grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 2rem !important;
 }
 
 .card {
@@ -138,6 +138,7 @@ main {
     display: flex;
     flex-direction: column;
     position: relative;
+    width: 100%;
 }
 
 .card:hover {
@@ -161,7 +162,7 @@ main {
 }
 
 .card-img-wrapper {
-    height: 200px;
+    height: 220px;
     width: 100%;
     overflow: hidden;
 }
@@ -239,10 +240,10 @@ footer {
     to { opacity: 1; transform: translateY(0); }
 }
 
-/* Responsividade: Volta para 1 coluna no celular para não quebrar o layout */
+/* Responsividade: Transiciona para 1 coluna apenas no celular */
 @media (max-width: 768px) {
-    .timeline-grid {
-        grid-template-columns: 1fr;
+    .timeline-grid, .grid {
+        grid-template-columns: 1fr !important;
     }
     .categories-nav {
         flex-direction: column;
