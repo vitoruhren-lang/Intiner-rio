@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Ópticos e a Natureza da Luz</title>
+    <!-- Fonte Google Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Óptica: Das Aplicações à Física Quântica</h1>
+        <p>Explore as tecnologias do dia a dia, a evolução histórica do pensamento científico e a resposta para: Afinal, o que é a luz?</p>
+    </header>
+
+    <!-- Navegação Principal entre Seções -->
+    <nav class="main-nav">
+        <button class="nav-btn active" onclick="switchSection('aplicacoes', this)">
+            <i data-lucide="layout-grid"></i> Aplicações Práticas
+        </button>
+        <button class="nav-btn" onclick="switchSection('historia', this)">
+            <i data-lucide="history"></i> Evolução Histórica (Q&A)
+        </button>
+        <button class="nav-btn" onclick="switchSection('artigo', this)">
+            <i data-lucide="file-text"></i> Artigo Científico
+        </button>
+    </nav>
+
+    <main>
+
+        <!-- SEÇÃO 1: APLICAÇÕES PRÁTICAS -->
+        <section id="aplicacoes" class="section-content active">
+            <!-- Submenu de Categorias de Aplicações -->
+            <div class="categories-nav">
+                <button class="category-btn active" onclick="switchTab('residencial', this)">
+                    <i data-lucide="home"></i> Residencial
+                </button>
+                <button class="category-btn" onclick="switchTab('comercial', this)">
+                    <i data-lucide="shopping-bag"></i> Comercial
+                </button>
+                <button class="category-btn" onclick="switchTab('escolar', this)">
+                    <i data-lucide="graduation-cap"></i> Escolar
+                </button>
+                <button class="category-btn" onclick="switchTab('industrial', this)">
+                    <i data-lucide="factory"></i> Industrial
+                </button>
+            </div>
+
+            <!-- Residencial -->
+            <div id="residencial" class="tab-content active">
+                <div class="category-intro">
+                    <strong>Residencial:</strong> Aparelhos que usamos no dia a dia em casa para entretenimento, segurança ou praticidade.
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="Projetor de Cinema">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Projetor de Cinema em Casa</h2>
+                            <p class="card-text">Utiliza um sistema de lentes convergentes e espelhos (ou chips DLP) para ampliar uma imagem pequena gerada por uma fonte de luz e projetá-la nitidamente em uma tela distante.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=600&q=80" alt="Câmeras de Segurança">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Câmeras de Segurança</h2>
+                            <p class="card-text">Funcionam com lentes que focalizam a luz refletida pelos objetos em um sensor digital, ajustando a abertura e o foco de acordo com a iluminação do ambiente.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=600&q=80" alt="Óculos de Grau">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Óculos de Grau / Lentes de Contato</h2>
+                            <p class="card-text">Utilizam lentes esféricas ou cilíndricas para corrigir erros de refração (miopia, hipermetropia e astigmatismo), fazendo com que a imagem se forme exatamente na retina.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comercial -->
+            <div id="comercial" class="tab-content">
+                <div class="category-intro">
+                    <strong>Comercial:</strong> Equipamentos comuns em lojas, supermercados, escritórios e estúdios fotográficos.
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1556742049-0a67d825c04e?auto=format&fit=crop&w=600&q=80" alt="Leitor de Código de Barras">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Leitor de Código de Barras</h2>
+                            <p class="card-text">Utiliza um feixe de laser e espelhos giratórios. A luz reflete de forma diferente nas barras claras e escuras, e um sensor fotoelétrico converte essas variações em dados digitais.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80" alt="Câmeras Profissionais">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Câmeras Fotográficas Profissionais</h2>
+                            <p class="card-text">Combinam complexos conjuntos de lentes para controlar entrada de luz, foco e zoom, capturando imagens com alta fidelidade física da luz.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=600&q=80" alt="Fotocopiadoras">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Fotocopiadoras</h2>
+                            <p class="card-text">Utilizam uma fonte de luz brilhante e lentes/espelhos para projetar a imagem do documento original sobre um tambor fotorreceptor carregado eletricamente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Escolar -->
+            <div id="escolar" class="tab-content">
+                <div class="category-intro">
+                    <strong>Escolar:</strong> Instrumentos utilizados em salas de aula e laboratórios de ensino.
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Microscópio Óptico">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Microscópio Óptico</h2>
+                            <p class="card-text">Composto por um sistema de duas lentes (objetiva e ocular). A objetiva amplia a imagem real e a ocular amplia novamente, gerando uma imagem virtual altamente ampliada.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80" alt="Projetor Multimídia">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Projetor Multimídia</h2>
+                            <p class="card-text">Foca na projeção de alta luminosidade para ambientes claros, utilizando a refração da luz através de painéis de cristal líquido ou chips ópticos.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80" alt="Lupa">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Lupa</h2>
+                            <p class="card-text">Uma lente convergente simples. Quando o objeto é colocado entre o foco e o centro óptico, ela gera uma imagem virtual, direita e maior.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Industrial -->
+            <div id="industrial" class="tab-content">
+                <div class="category-intro">
+                    <strong>Industrial:</strong> Tecnologias de alta precisão aplicadas em fábricas, engenharia e infraestrutura.
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=600&q=80" alt="Corte a Laser">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Máquinas de Corte a Laser</h2>
+                            <p class="card-text">Utilizam espelhos e lentes especiais para concentrar um feixe laser de alta potência num ponto microscópico, gerando calor para derreter ou vaporizar aço e acrílico.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=600&q=80" alt="Fibra Óptica">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Cabos de Fibra Óptica</h2>
+                            <p class="card-text">Baseados na reflexão interna total. A luz viaja pelo núcleo de vidro batendo nas paredes sem escapar, transmitindo dados na velocidade da luz por longas distâncias.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img-wrapper">
+                            <img class="card-img" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80" alt="Sensores de Presença">
+                        </div>
+                        <div class="card-body">
+                            <h2 class="card-title">Sensores de Presença / Barreiras Ópticas</h2>
+                            <p class="card-text">Utilizam um emissor infravermelho e um receptor. Quando o feixe é interrompido por um objeto, o circuito óptico é quebrado e a máquina para por segurança.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SEÇÃO 2: EVOLUÇÃO HISTÓRICA (PERGUNTAS E RESPOSTAS) -->
+        <section id="historia" class="section-content">
+            <div class="section-intro">
+                <h2>1ª Etapa: A Evolução do Conceito da Luz</h2>
+                <p>Respostas e marcos fundamentais na jornada dos cientistas para desvendar a natureza da luz.</p>
+            </div>
+
+            <div class="qa-grid">
+                <div class="qa-card">
+                    <div class="qa-icon"><i data-lucide="eye"></i></div>
+                    <h3>a) Primeiras Teorias da Antiguidade</h3>
+                    <p><strong>Teoria da Emissão:</strong> Defendia que os olhos emitiam raios que alcançavam os objetos.</p>
+                    <p><strong>Teoria da Intromissão:</strong> Afirmava que a luz refletida pelos objetos entrava nos olhos (ideia ancestral da explicação moderna).</p>
+                </div>
+
+                <div class="qa-card">
+                    <div class="qa-icon"><i data-lucide="waves"></i></div>
+                    <h3>b) A Luz por Christiaan Huygens</h3>
+                    <p>Huygens propôs que a luz era uma <strong>onda</strong> se propagando por um meio hipotético chamado <em>éter</em>. Seu princípio explicou reflexão, refração e difração.</p>
+                </div>
+
+                <div class="qa-card">
+                    <div class="qa-icon"><i data-lucide="prism"></i></div>
+                    <h3>c) As Contribuições de Isaac Newton</h3>
+                    <p>Newton defendeu a <strong>teoria corpuscular</strong> (luz feita de pequenas partículas). Demonstrou com prismas que a luz branca é formada pelas cores do espectro visível.</p>
+                </div>
+
+                <div class="qa-card">
+                    <div class="qa-icon"><i data-lucide="split"></i></div>
+                    <h3>d) O Experimento de Thomas Young</h3>
+                    <p>Realizou o famoso <strong>experimento da dupla fenda</strong>. As franjas de interferência observadas provaram que a luz possui comportamento ondulatório, fortalecendo a visão de Huygens.</p>
+                </div>
+
+                <div class="qa-card">
+                    <div class="qa-icon"><i data-lucide="zap"></i></div>
+                    <h3>e) O Eletromagnetismo de Maxwell</h3>
+                    <p>Demonstrou matematicamente que a luz é uma <strong>onda eletromagnética</strong> (campos elétricos e magnéticos oscilantes). Unificou Eletricidade, Magnetismo e Óptica.</p>
+                </div>
+
+                <div class="qa-card">
+                    <div class="qa-icon"><i data-lucide="sun"></i></div>
+                    <h3>f) Einstein e a Necessidade dos Fótons</h3>
+                    <p>Para explicar o <strong>efeito fotoelétrico</strong>, Einstein propôs que a luz viaja em pacotes discretos de energia chamados <strong>fótons</strong>, dando início à Teoria Quântica da Luz.</p>
+                </div>
+
+                <div class="qa-card full-width">
+                    <div class="qa-icon"><i data-lucide="sparkles"></i></div>
+                    <h3>g) A Elucidação de Louis de Broglie</h3>
+                    <p>Expandiu o conceito ao propor que a matéria também apresenta comportamento ondulatório. Consolidou o conceito de <strong>dualidade onda-partícula</strong>.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SEÇÃO 3: ARTIGO CIENTÍFICO -->
+        <section id="artigo" class="section-content">
+            <article class="paper-container">
+                <header class="paper-header">
+                    <span class="paper-tag">2ª Etapa — Artigo Científico</span>
+                    <h2>Afinal, o que é a luz?</h2>
+                    <p class="paper-subtitle">Uma jornada histórica da reflexão antiga à dualidade onda-partícula da Física Quântica.</p>
+                </header>
+
+                <div class="paper-body">
+                    <p class="lead">
+                        A compreensão da natureza da luz evoluiu ao longo da história da ciência. Na Antiguidade, diferentes filósofos formularam hipóteses para explicar como enxergamos os objetos. Com o desenvolvimento da ciência, essas ideias foram sendo substituídas por teorias fundamentadas em experimentos e observações.
+                    </p>
+
+                    <p>
+                        No século XVII, <strong>Christiaan Huygens</strong> propôs que a luz era uma onda, enquanto <strong>Isaac Newton</strong> defendia que ela era formada por partículas. Durante muito tempo, essas duas teorias competiram entre si. No início do século XIX, <strong>Thomas Young</strong> realizou o experimento da dupla fenda e demonstrou o fenômeno da interferência, fornecendo fortes evidências de que a luz possui natureza ondulatória.
+                    </p>
+
+                    <p>
+                        Posteriormente, <strong>James Clerk Maxwell</strong> mostrou que a luz é uma onda eletromagnética capaz de se propagar no espaço sem necessidade de um meio material. Essa descoberta unificou os conhecimentos sobre eletricidade, magnetismo e óptica.
+                    </p>
+
+                    <p>
+                        Entretanto, alguns fenômenos não podiam ser explicados apenas pela teoria ondulatória. Para interpretar o efeito fotoelétrico, <strong>Albert Einstein</strong> propôs que a luz também é formada por pequenas quantidades de energia chamadas fótons. Essa explicação marcou o início da física quântica.
+                    </p>
+
+                    <p>
+                        Mais tarde, <strong>Louis de Broglie</strong> ampliou essa ideia ao demonstrar que a matéria também apresenta propriedades ondulatórias. Assim, consolidou-se o conceito de <strong>dualidade onda-partícula</strong>, segundo o qual tanto a luz quanto a matéria podem apresentar comportamento de onda ou de partícula, dependendo da forma como são observadas.
+                    </p>
+
+                    <div class="paper-conclusion">
+                        <h3>Conclusão</h3>
+                        <p>
+                            Portanto, a resposta para a pergunta <em>"Afinal, o que é a luz?"</em> é que ela possui <strong>natureza dual</strong>. Em alguns experimentos, comporta-se como uma onda eletromagnética; em outros, como um conjunto de partículas chamadas fótons. Essa compreensão é resultado de séculos de pesquisas e demonstra como o conhecimento científico evolui continuamente por meio de observações, experimentos e novas teorias.
+                        </p>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; Projetos de Física e Óptica — Publicado via GitHub Pages</p>
+    </footer>
+
+    <!-- JavaScript Externo -->
+    <script src="script.js"></script>
+</body>
+</html>
